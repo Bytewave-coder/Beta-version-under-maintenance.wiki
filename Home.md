@@ -55,7 +55,7 @@ Developer: Naman
 Brand: Byteswave
 Project Name: NEX GEN AI 1.5 Pro
 [Website ](https://bytewave-coder.github.io/Beta-version-under-maintenance/)
-(https://i.ibb.co/DDPZhs02/file-00000000b520622fa47bb2a03a3c8b09.png)
+![Image](https://i.ibb.co/DDPZhs02/file-00000000b520622fa47bb2a03a3c8b09.png)
 
 Future Updates:
 - Custom Chatbot Avatars
